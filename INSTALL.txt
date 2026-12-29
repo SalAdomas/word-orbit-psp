@@ -1,0 +1,49 @@
+WORD ORBIT 4.0  /  PSP
+=====================
+
+Ready to play. No build or internet connection needed.
+
+PSP
+---
+1. Unzip the download on your computer.
+2. Open the extracted PSP folder, then GAME.
+3. Copy only the WORDORBIT folder into PSP/GAME on your memory stick.
+   Create missing folders if needed. Keep your other games in place.
+
+   Memory stick
+   +-- PSP
+       +-- GAME
+           +-- WORDORBIT
+               +-- EBOOT.PBP
+
+4. Eject the memory stick safely. On a PSP with homebrew support,
+   open Game > Memory Stick > Word Orbit.
+
+If the game is missing, check for extra folders. The full path must be
+PSP/GAME/WORDORBIT/EBOOT.PBP. The two text files can stay on your computer.
+
+PPSSPP
+------
+Unzip the download and open PSP/GAME/WORDORBIT/EBOOT.PBP in PPSSPP.
+
+UPDATING AND SAVES
+------------------
+Replace only PSP/GAME/WORDORBIT/EBOOT.PBP. Keep PSP/WORDORBIT untouched.
+That separate folder holds points, purchased hints and both puzzles.
+Press SELECT before closing to save a partially typed word immediately.
+If you see "Unsaved", check free space and write access.
+
+PLAY
+----
+Choose Poople or Wordle with the D-pad and press X. Square opens Help.
+
+D-pad      Move between letters
+X          Type the selected letter
+Circle     Delete or cancel a quick edit
+START      Submit or start another round after finishing
+SELECT     Return to the mode menu
+Triangle   Spend one point on a hint
+L or R     Edit one position in Poople when the entry is empty
+L + R      Give up for one point, or for free if you have zero points
+
+Win either game to earn one point. Both games use the same balance.
